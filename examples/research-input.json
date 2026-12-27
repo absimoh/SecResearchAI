@@ -1,0 +1,20 @@
+{
+  "topic": "Defensive review of exposed API authentication configuration",
+  "context": "Prepare a learning brief for a defensive security review. Focus on authentication design, safe validation, and remediation.",
+  "sources": [
+    {
+      "title": "Example Vendor Security Advisory",
+      "publisher": "Example Security Team",
+      "published": "2026-01-15",
+      "url": "https://example.com/security/advisory",
+      "excerpt": "Replace this placeholder with a short excerpt from an official vendor advisory. Include affected versions and fixed versions when available."
+    },
+    {
+      "title": "Example API Security Guidance",
+      "publisher": "Example Documentation",
+      "published": "2026-02-01",
+      "url": "https://example.com/docs/api-security",
+      "excerpt": "Replace this placeholder with a relevant excerpt from official API security documentation."
+    }
+  ]
+}
